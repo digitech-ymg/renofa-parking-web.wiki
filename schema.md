@@ -16,7 +16,11 @@
 | name | type | example | note |
 | --- | --- | --- | --- |
 | name | string | JA山口 |  |
+| officialName | string | JA山口県 山口統括本部支社臨時駐車場 |  |
 | address | string | 山口市維新公園３丁目１１−１ |  |
+| carCapacity | number | 100 | 収容台数 |
+| distanceToStadium | number | 90 | 単位はメートル |
+| timeToStadium | number | 2 | 単位は分 |
 | latitude | number | 34.1548353 | for googleMap |
 | longitude | number | 131.4409601 | for googleMap |
 | openAt | string(Date) | 2021-11-28T11:00:00+09 | 開場時刻 |
