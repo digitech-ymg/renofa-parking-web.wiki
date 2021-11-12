@@ -49,7 +49,11 @@
   "parkings": [
     {
       "name": "有料駐車場",
+      "officialName": "有料駐車場",
       "address": "山口市維新公園４-７",
+      "carCapacity": 300,
+      "distanceToStadium": 90,
+      "timeToStadium": 2,
       "latitude": 34.152718,
       "longitude": 131.436113,
       "openAt": "2021-11-28T08:00:00+09",
@@ -73,7 +77,11 @@
     },
     {
       "name": "JA山口",
+      "officialName": "JA山口県 山口統括本部支社臨時駐車場",
       "address": "山口市維新公園３丁目１１−１",
+      "carCapacity": 100,
+      "distanceToStadium": 90,
+      "timeToStadium": 2,
       "latitude": 34.1548353,
       "longitude": 131.4409601,
       "openAt": "2021-11-28T11:00:00+09",
@@ -85,7 +93,11 @@
     },
     {
       "name": "トラック協会",
+      "officialName": "山口県トラック協会臨時駐車場",
       "address": "山口市宝町２−８４",
+      "carCapacity": 100,
+      "distanceToStadium": 1300,
+      "timeToStadium": 16,
       "latitude": 34.158161,
       "longitude": 131.4450973,
       "openAt": "2021-11-28T08:00:00+09",
@@ -106,8 +118,12 @@
       ]
     },
     {
-      "name": "椹野川河川敷",
+      "name": "河川敷",
+      "officialName": "椹野川河川敷臨時駐車場",
       "address": "山口市黒川",
+      "carCapacity": 200,
+      "distanceToStadium": 2000,
+      "timeToStadium": 25,
       "latitude": 34.1618553,
       "longitude": 131.4392773,
       "openAt": "2021-11-28T08:00:00+09",
@@ -127,6 +143,22 @@
         { "at": "2021-11-28T13:00:00+09", "ratio": 0.18 },
         { "at": "2021-11-28T13:30:00+09", "ratio": 0.4 },
         { "at": "2021-11-28T14:00:00+09", "ratio": 0.7 }
+      ]
+    },
+    {
+      "name": "パナソニック",
+      "officialName": "パナソニックエレクトロニックデバイス山口臨時駐車場",
+      "address": "山口市朝田作田口1285",
+      "carCapacity": 400,
+      "distanceToStadium": 1700,
+      "timeToStadium": 20,
+      "latitude": 34.1476964,
+      "longitude": 131.4270984,
+      "openAt": "2021-11-28T10:00:00+09",
+      "closeAt": "2021-11-28T18:00:00+09",
+      "status": "disable",
+      "predicts": [
+        { "at": "2021-11-28T10:00:00+09", "ratio": 0.0 }
       ]
     }
   ],
