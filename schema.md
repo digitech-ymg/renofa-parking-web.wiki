@@ -27,6 +27,7 @@
 | closeAt | string(Date) | 2021-11-28T16:00:00+09 | 閉場時刻 |
 | status | string | enable | "disable"\|"enable"\|"full"、満車時に"full"にして予測よりこちらを優先する |
 | predicts | Array[Object([predict](#predict))] |  |  |
+| images | Array[string] | "/img/parking-ja1.jpg" | 画像パス |
 
 ## predict
 
@@ -73,6 +74,10 @@
         { "at": "2021-11-28T13:00:00+09", "ratio": 0.19 },
         { "at": "2021-11-28T13:30:00+09", "ratio": 0.35 },
         { "at": "2021-11-28T14:00:00+09", "ratio": 0.5 }
+      ],
+      "images": [
+        "/img/parking-paid1.jpg",
+        "/img/parking-paid2.jpg"
       ]
     },
     {
@@ -89,6 +94,10 @@
       "status": "disable",
       "predicts": [
         { "at": "2021-11-28T11:00:00+09", "ratio": 0.00 },
+      ],
+      "images": [
+        "/img/parking-ja1.jpg",
+        "/img/parking-ja2.jpg"
       ]
     },
     {
@@ -115,6 +124,10 @@
         { "at": "2021-11-28T12:00:00+09", "ratio": 0.78 },
         { "at": "2021-11-28T12:30:00+09", "ratio": 0.93 },
         { "at": "2021-11-28T13:00:00+09", "ratio": 1.0 }
+      ],
+      "images": [
+        "/img/parking-truck1.jpg",
+        "/img/parking-truck2.jpg"
       ]
     },
     {
@@ -143,6 +156,10 @@
         { "at": "2021-11-28T13:00:00+09", "ratio": 0.18 },
         { "at": "2021-11-28T13:30:00+09", "ratio": 0.4 },
         { "at": "2021-11-28T14:00:00+09", "ratio": 0.7 }
+      ],
+      "images": [
+        "/img/parking-riverbed1.jpg",
+        "/img/parking-riverbed2.jpg"
       ]
     },
     {
@@ -159,6 +176,10 @@
       "status": "disable",
       "predicts": [
         { "at": "2021-11-28T10:00:00+09", "ratio": 0.0 }
+      ],
+      "images": [
+        "/img/parking-panasonic1.jpg",
+        "/img/parking-panasonic2.jpg"
       ]
     }
   ],
