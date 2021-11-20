@@ -15,6 +15,7 @@
 
 | name | type | example | note |
 | --- | --- | --- | --- |
+| key | string | ja | 駐車場ページとかで使う識別キー（略称英字） |
 | name | string | JA山口 |  |
 | officialName | string | JA山口県 山口統括本部支社臨時駐車場 |  |
 | address | string | 山口市維新公園３丁目１１−１ |  |
@@ -49,6 +50,7 @@
   "finishAt": "2021-11-28T16:00:00+09",
   "parkings": [
     {
+      "key": "paid",
       "name": "有料駐車場",
       "officialName": "有料駐車場",
       "address": "山口市維新公園４-７",
@@ -81,6 +83,7 @@
       ]
     },
     {
+      "key": "ja",
       "name": "JA山口",
       "officialName": "JA山口県 山口統括本部支社臨時駐車場",
       "address": "山口市維新公園３丁目１１−１",
@@ -101,6 +104,7 @@
       ]
     },
     {
+      "key": "truck",
       "name": "トラック協会",
       "officialName": "山口県トラック協会臨時駐車場",
       "address": "山口市宝町２−８４",
@@ -131,6 +135,7 @@
       ]
     },
     {
+      "key": "riverbed",
       "name": "河川敷",
       "officialName": "椹野川河川敷臨時駐車場",
       "address": "山口市黒川",
@@ -163,6 +168,7 @@
       ]
     },
     {
+      "key": "panasonic",
       "name": "パナソニック",
       "officialName": "パナソニックエレクトロニックデバイス山口臨時駐車場",
       "address": "山口市朝田作田口1285",
