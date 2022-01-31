@@ -24,6 +24,7 @@
 | timeToStadium | number | 2 | 単位は分 |
 | latitude | number | 34.1548353 | for googleMap |
 | longitude | number | 131.4409601 | for googleMap |
+| routeUrl | string | https://.... | for googleMap embed url |
 | openAt | string(Date) | 2021-11-28T11:00:00+09 | 開場時刻 |
 | closeAt | string(Date) | 2021-11-28T16:00:00+09 | 閉場時刻 |
 | status | string | enable | "disable"\|"enable"\|"full"、満車時に"full"にして予測よりこちらを優先する |
@@ -59,6 +60,7 @@
       "timeToStadium": 2,
       "latitude": 34.152718,
       "longitude": 131.436113,
+      "routeUrl": "https://...",
       "openAt": "2021-11-28T08:00:00+09",
       "closeAt": "2021-11-28T18:00:00+09",
       "status": "enable",
@@ -92,6 +94,7 @@
       "timeToStadium": 2,
       "latitude": 34.1548353,
       "longitude": 131.4409601,
+      "routeUrl": "https://...",
       "openAt": "2021-11-28T11:00:00+09",
       "closeAt": "2021-11-28T18:00:00+09",
       "status": "disable",
@@ -113,6 +116,7 @@
       "timeToStadium": 16,
       "latitude": 34.158161,
       "longitude": 131.4450973,
+      "routeUrl": "https://...",
       "openAt": "2021-11-28T08:00:00+09",
       "closeAt": "2021-11-28T18:00:00+09",
       "status": "enable",
@@ -144,6 +148,7 @@
       "timeToStadium": 25,
       "latitude": 34.1618553,
       "longitude": 131.4392773,
+      "routeUrl": "https://...",
       "openAt": "2021-11-28T08:00:00+09",
       "closeAt": "2021-11-28T18:00:00+09",
       "status": "enable",
@@ -177,6 +182,7 @@
       "timeToStadium": 20,
       "latitude": 34.1476964,
       "longitude": 131.4270984,
+      "routeUrl": "https://...",
       "openAt": "2021-11-28T10:00:00+09",
       "closeAt": "2021-11-28T18:00:00+09",
       "status": "disable",
