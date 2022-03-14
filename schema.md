@@ -9,6 +9,7 @@
 | startAt | string(Date) | 2021-11-28T14:00:00+09 |  |
 | finishAt | string(Date) | 2021-11-28T16:00:00+09 |  |
 | opponent | string | ヴァンフォーレ甲府 |  |
+| availableParkings | Array[string] | ["paid", "ja", "truck"] | 利用可能な駐車場ID、表示順は駐車場のorder（取得する際のクエリ指定） |
 
 # parking
 
@@ -27,7 +28,6 @@
 | routeUrl | string | https://.... | for googleMap embed url |
 | hourToOpen | number | 3 | 試合開始時間前に開場する時間 |
 | hourToClose | number | 2 | 試合終了時間後に閉場する時間 |
-| status | string | enable | "disable"\|"enable"\|"full"、満車時に"full"にして予測よりこちらを優先する |
 | predicts | Array[Object([predict](#predict))] |  |  |
 | images | Array[string] | "/img/parking-ja1.jpg" | 画像パス |
 
