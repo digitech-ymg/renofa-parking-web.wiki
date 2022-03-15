@@ -2,14 +2,18 @@
 
 | name | type | example | note |
 | --- | --- | --- | --- |
+| id | string | 20211128 | 年月日 |
 | kind | string | 明治安田生命J2リーグ | リーグ以外なら「ルヴァンカップ」「天皇杯」など |
 | section | string | 第41節 | カップ戦なら「２回戦」「準決勝」など |
-| partner | string | upr | アウェイや無い場合は空文字 |
+| partner | string | upr | 無い場合は空文字 |
 | thanksday | string | 山陽小野田市 | 無い場合は空文字 |
 | startAt | string(Date) | 2021-11-28T14:00:00+09 |  |
 | finishAt | string(Date) | 2021-11-28T16:00:00+09 |  |
+| weekday | string | 日 | 月/火/水/木/金/土/日のいずれか |
+| isHoliday | bool | false | 祝日フラグ |
 | opponent | string | ヴァンフォーレ甲府 |  |
 | availableParkings | Array[string] | ["paid", "ja", "truck"] | 利用可能な駐車場ID、表示順は駐車場のorder（取得する際のクエリ指定） |
+| attendance | number | 3000 | 入場者数（事後登録） |
 
 # parking
 
@@ -37,3 +41,13 @@
 | --- | --- | --- | --- |
 | minutes | number | -60 | 試合開始時間前の分 |
 | ratio | number | 0.30 | Viewで「％」表記　|
+
+# post
+| name | type | example | note |
+| --- | --- | --- | --- |
+| id | string | RywYwWh2QnxRZb0BFbsm | ランダム20文字（Firestore自動ID） |
+| nickname | string | レノ太郎 | 任意のニックネーム（１０文字以内） |
+| gameId | string | 20211128 | 試合ID |
+| parkingId | string | ja | 駐車場ID |
+| parkingRatio | number | 0.8 | 0.1/0.5/0.8/1.0のいずれか |
+| createdAt | string(Date) | 2022-04-17T11:22:33+09 | 投稿時刻（サーバー側で入れる） |
