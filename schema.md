@@ -49,5 +49,5 @@
 | nickname | string | レノ太郎 | 任意のニックネーム（１０文字以内） |
 | gameId | string | 20211128 | 試合ID |
 | parkingId | string | ja | 駐車場ID |
-| parkingRatio | number | 0.8 | 0.1/0.5/0.8/1.0のいずれか |
-| createdAt | string(Date) | 2022-04-17T11:22:33+09 | 投稿時刻（サーバー側で入れる） |
+| parkingMinutes | number | -60 | 試合開始時刻との差分の分 |
+|　　postedAt | string(Date) | 2022-04-17T11:22:33+09 | 投稿時刻（サーバー側で入れる） |
