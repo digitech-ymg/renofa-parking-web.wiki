@@ -32,11 +32,11 @@
 | routeUrl | string | https://.... | for googleMap embed url |
 | hourToOpen | number | 3 | 試合開始時間前に開場する時間 |
 | hourToClose | number | 2 | 試合終了時間後に閉場する時間 |
-| predictStates | Array[Object([state](#state))] |  |  |
-| adoptionStates | Array[Object([state](#state))] |  |  |
+| predictParkingStates | Array[Object([parkingState](#parkingState))] |  | 予測駐車場ステータス |
+| adoptionParkingStates | Array[Object([parkingState](#parkingState))] |  | 受け入れ駐車場ステータス |
 | images | Array[string] | "/img/parking-ja1.jpg" | 画像パス |
 
-## state
+## parkingState
 
 | name | type | example | note |
 | --- | --- | --- | --- |
