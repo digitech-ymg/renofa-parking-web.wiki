@@ -36,14 +36,25 @@
 | adoptionParkingStates | Array[Object([parkingState](#parkingState))] |  | 受け入れ駐車場ステータス |
 | images | Array[string] | "/img/parking-ja1.jpg" | 画像パス |
 
-## parkingState
+# parkingState
 
 | name | type | example | note |
 | --- | --- | --- | --- |
 | minutes | number | -60 | 試合開始時間前の分 |
 | ratio | number | 0.30 | Viewで「％」表記　|
 
+# parkingCount
+
+| name | type | example | note |
+| --- | --- | --- | --- |
+| id | string | a4mlJfZSRiR9B6T93sf8J1A3xF02 | ランダム20文字（Firestore自動ID） |
+| gameId | string | 20221023 | 試合ID |
+| parkingId | string | ja | 駐車場ID(paid/ja/truck/riverbed/panasonicのいずれか) |
+| count | number | 1 | 1台 |
+|　　createdAt | string(Date) | 2022-04-17T11:22:33+09 | 計測時刻 |
+
 # post
+
 | name | type | example | note |
 | --- | --- | --- | --- |
 | id | string | RywYwWh2QnxRZb0BFbsm | ランダム20文字（Firestore自動ID） |
@@ -55,11 +66,12 @@
 | userId | string | rjzW0Lx954O5IHpMlWlmA5NtKMy2 | ユーザーID |
 
 # user
+
 | name | type | example | note |
 | --- | --- | --- | --- |
 | id | string | rjzW0Lx954O5IHpMlWlmA5NtKMy2 | ランダム20文字（Firestore自動ID） |
 | nickname | string | renomaru | TwitterのサムネイルURL |
 | photoURL | string | https://pbs.twimg.com/profile_images/....png | TwitterのサムネイルURL |
-|　　createdAt | string(Date) | 2022-10-01T22:28:00+09 | 投稿時刻（サーバー側で入れる） |
+|　　createdAt | string(Date) | 2022-10-01T22:28:00+09 | 初回認証時刻 |
 
 
