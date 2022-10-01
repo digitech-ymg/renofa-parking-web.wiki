@@ -52,3 +52,14 @@
 | parkingId | string | ja | 駐車場ID |
 | parkingMinutes | number | -60 | 試合開始時刻との差分の分 |
 |　　postedAt | string(Date) | 2022-04-17T11:22:33+09 | 投稿時刻（サーバー側で入れる） |
+| userId | string | rjzW0Lx954O5IHpMlWlmA5NtKMy2 | ユーザーID |
+
+# user
+| name | type | example | note |
+| --- | --- | --- | --- |
+| id | string | rjzW0Lx954O5IHpMlWlmA5NtKMy2 | ランダム20文字（Firestore自動ID） |
+| nickname | string | renomaru | TwitterのサムネイルURL |
+| photoURL | string | https://pbs.twimg.com/profile_images/....png | TwitterのサムネイルURL |
+|　　createdAt | string(Date) | 2022-10-01T22:28:00+09 | 投稿時刻（サーバー側で入れる） |
+
+
