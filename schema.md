@@ -14,6 +14,10 @@
 | opponent | string | ヴァンフォーレ甲府 |  |
 | availableParkings | Array[string] | ["paid", "ja", "truck"] | 利用可能な駐車場ID、表示順は駐車場のorder（取得する際のクエリ指定） |
 | attendance | number | 3000 | 入場者数（事後登録） |
+| result | string | win | win/draw/lose（事後登録） |
+| goalScore | number | 0 | 得点（事後登録） |
+| goalAgainst | number | 0 | 失点（事後登録） |
+
 
 # parking
 
