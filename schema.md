@@ -79,6 +79,6 @@
 |　　createdAt | string(Date) | 2022-10-01T22:28:00+09 | 初回認証時刻 |
 |　　title | string | 涙の数だけ強くなるサポーター | 称号 |
 |　　titleDescription | string | 観戦した中でレノファの負け数が多い方 | 称号説明 |
-|　　postTimes2022 | number | ５ | 2022シーズンの投稿数 |
+|　　postTimes | number | ５ | 今シーズンの投稿数 |
 
 
