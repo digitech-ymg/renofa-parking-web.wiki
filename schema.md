@@ -13,6 +13,8 @@
 | isHoliday | bool | false | 祝日フラグ |
 | opponent | string | ヴァンフォーレ甲府 |  |
 | availableParkings | Array[string] | ["paid", "ja", "truck"] | 利用可能な駐車場ID、表示順は駐車場のorder（取得する際のクエリ指定） |
+| soldOutParkings | Array[string] | ["paid"] | 売り切れた駐車場（有料駐車場のみ） |
+| parkingOpenAdjustments | Array[ParkiparkingOpenAdjustment] | [{"parkingId":"ja", "minutes":120}] | 試合毎の駐車場開場時刻調整 |
 | attendance | number | 3000 | 入場者数（事後登録） |
 | result | string | win | win/draw/lose（事後登録） |
 | goalScore | number | 0 | 得点（事後登録） |
